@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MySMS — Your messages. Smarter, safer, simpler.</title>
-  <meta name="description" content="An Android SMS app built for clearer conversations, fast on-device search, transaction insights, and privacy-conscious organization. No internet permission required.">
+  <title>MySMS — Messages, beautifully organized.</title>
+  <meta name="description" content="A smarter Android SMS inbox. Private, fast, entirely yours. On-device search, transaction insights, OTP center, dual-SIM support, and no internet permission.">
   <link rel="canonical" href="https://gangappa.github.io/mysms-public/">
-  <meta property="og:title" content="MySMS for Android">
-  <meta property="og:description" content="Clearer conversations, faster local search, and privacy-conscious SMS organization. No backend, no ads, no trackers.">
+  <meta property="og:title" content="MySMS — Messages, beautifully organized.">
+  <meta property="og:description" content="A smarter SMS inbox for Android. Private, fast, no ads, no account required, no internet permission.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gangappa.github.io/mysms-public/">
   <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
@@ -19,62 +19,247 @@
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="./">
-        <img src="./assets/logo.svg" alt="" width="32" height="32">
+        <img src="./assets/logo.svg" alt="" width="38" height="38">
         <span>MySMS</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
+      <nav class="nav-pill" aria-label="Primary navigation">
         <a href="#features">Features</a>
         <a href="#privacy">Privacy</a>
         <a href="#screenshots">Screenshots</a>
         <a href="#faq">FAQ</a>
-        <a href="#download">Download</a>
-        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch color theme">Theme: System</button>
       </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch color theme">System</button>
+        <a class="btn-nav" href="#download">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          <span>Download APK</span>
+        </a>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="container hero-grid">
+    <div class="hero-wrap">
+      <section class="container hero-grid">
         <div>
-          <span class="eyebrow">Android 7.0+ · No Internet Permission</span>
-          <h1>Your messages. Smarter, safer, simpler.</h1>
-          <p class="lead">An Android SMS experience designed for clearer conversations, faster search and privacy-conscious organization — running locally on your device.</p>
+          <span class="hero-badge">
+            <span class="android-dot" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.43 11.43 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.81 10.81 0 0 0 1 18h22a10.81 10.81 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+            </span>
+            Private by design &bull; Android
+          </span>
+
+          <h1>Messages,<br><span class="text-gradient">beautifully</span><br>organized.</h1>
+          <p class="lead">A smarter SMS inbox. Private, fast, entirely yours.</p>
+
+          <ul class="hero-checks">
+            <li><span class="check-icon" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Smart organization</li>
+            <li><span class="check-icon" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Transaction insights</li>
+            <li><span class="check-icon" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>OTP center</li>
+            <li><span class="check-icon" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Spam &amp; scam protection</li>
+          </ul>
+
           <div class="cta-row">
-            <a class="btn btn-primary" href="#download">Download for Android</a>
-            <a class="btn btn-secondary" href="#features">Explore features</a>
+            <a class="btn btn-primary" href="#download">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              <span class="btn-text-stack">Download for Android<span class="btn-sub">Free &bull; Latest version (APK)</span></span>
+            </a>
+            <a class="btn btn-outline" href="#features">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              <span>Explore features</span>
+            </a>
           </div>
         </div>
-        <div class="phone-frame" role="img" aria-label="Placeholder for MySMS inbox screenshot using synthetic demo messages">
-          <span class="placeholder-tag">Screenshot placeholder</span>
-          <strong>Inbox Preview</strong>
-          <p style="color: var(--muted); font-size: 0.9rem; margin: 0;">Replace with a real MySMS screenshot captured using synthetic messages (no personal SMS, OTPs, or account numbers).</p>
+
+        <div>
+          <div class="phone-stage" role="img" aria-label="Illustrative preview of MySMS inbox and transaction insights using synthetic demo data">
+            <div class="phone-device phone-main" aria-hidden="true">
+              <div class="phone-notch"></div>
+              <div class="phone-status"><span>7:19</span><span>5G &#9646;</span></div>
+              <div class="pm-header">
+                <div class="pm-brand"><img src="./assets/logo.svg" alt=""><span>MySMS</span></div>
+                <div class="pm-icons"><span>&#9906;</span><span>&#8942;</span></div>
+              </div>
+              <div class="pm-tabs">
+                <span class="pm-tab active">All</span>
+                <span class="pm-tab">Personal</span>
+                <span class="pm-tab">Transactions</span>
+                <span class="pm-tab">Updates</span>
+              </div>
+              <div class="pm-list">
+                <div class="pm-row">
+                  <div class="pm-avatar av-bank">HB</div>
+                  <div><div class="pm-sender">Demo Bank</div><div class="pm-snippet">A/c **3045 debited by &#8377;2,500 on 18 Dec. Bal: &#8377;48,320.</div></div>
+                  <div class="pm-meta"><span class="pm-time">6:47 PM</span><span class="pm-badge">2</span></div>
+                </div>
+                <div class="pm-row">
+                  <div class="pm-avatar av-tel">TC</div>
+                  <div><div class="pm-sender">Telecom</div><div class="pm-snippet">Your plan has been renewed for 28 days.</div></div>
+                  <div class="pm-meta"><span class="pm-time">5:20 PM</span></div>
+                </div>
+                <div class="pm-row">
+                  <div class="pm-avatar av-ord">ST</div>
+                  <div><div class="pm-sender">Store</div><div class="pm-snippet">Order #A34567 shipped. Track: <span class="pm-link">example.test/t</span></div></div>
+                  <div class="pm-meta"><span class="pm-time">3:18 PM</span></div>
+                </div>
+                <div class="pm-row">
+                  <div class="pm-avatar av-otp">OT</div>
+                  <div><div class="pm-sender">OTP &bull; Bank</div><div class="pm-snippet">Your OTP is &bull;&bull;&bull;&bull;&bull;&bull;. Valid for 10 minutes.</div></div>
+                  <div class="pm-meta"><span class="pm-time">1:02 PM</span></div>
+                </div>
+                <div class="pm-row">
+                  <div class="pm-avatar av-bill">BB</div>
+                  <div><div class="pm-sender">Broadband</div><div class="pm-snippet">Bill of &#8377;799 is due on 25 Dec.</div></div>
+                  <div class="pm-meta"><span class="pm-time">10:14 AM</span></div>
+                </div>
+              </div>
+              <div class="pm-fab">&#9998;</div>
+              <div class="pm-bottom">
+                <span class="active">Messages</span>
+                <span>Insights</span>
+                <span>Dates</span>
+                <span>Settings</span>
+              </div>
+            </div>
+
+            <div class="phone-device phone-back" aria-hidden="true">
+              <div class="phone-notch"></div>
+              <div class="phone-status"><span>7:19</span><span>&#9646;</span></div>
+              <div class="pi-head"><span>&larr;</span><span>Transaction Insights</span></div>
+              <div class="pi-pills">
+                <span class="pi-pill">7D</span>
+                <span class="pi-pill active">30D</span>
+                <span class="pi-pill">Custom</span>
+              </div>
+              <div class="pi-card">
+                <div class="pi-label">This Month</div>
+                <div class="pi-amount">&#8377;42,560</div>
+                <div class="pi-trend">&uarr; 12% vs last month</div>
+              </div>
+              <div class="pi-stat debit"><span>&uarr; Debited</span><span>&#8377;34,200</span></div>
+              <div class="pi-stat credit"><span>&darr; Credited</span><span>&#8377;8,360</span></div>
+              <div class="pi-bars">
+                <div class="pi-bar" style="height:34%"></div>
+                <div class="pi-bar" style="height:48%"></div>
+                <div class="pi-bar" style="height:64%"></div>
+                <div class="pi-bar" style="height:78%"></div>
+                <div class="pi-bar" style="height:96%"></div>
+              </div>
+              <div class="pi-months"><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+            </div>
+          </div>
+          <p class="preview-caption">Illustrative UI preview using synthetic sample data &mdash; real device captures coming to Screenshots.</p>
+        </div>
+      </section>
+
+      <svg class="hero-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,24 C240,64 480,0 760,28 C1040,56 1260,12 1440,30 L1440,60 L0,60 Z"/>
+      </svg>
+    </div>
+
+    <section class="trust-section" aria-label="Privacy highlights">
+      <div class="container">
+        <div class="trust-strip">
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <div><h3>On-device intelligence</h3><p>Your messages are processed on your device, not in the cloud.</p></div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m5 5 14 14"/></svg></div>
+            <div><h3>No ads</h3><p>A clean, focused and distraction-free experience.</p></div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <div><h3>No account required</h3><p>Start using the app instantly with your existing SMS.</p></div>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="features" class="section">
       <div class="container">
-        <h2>Built for everyday SMS clarity</h2>
-        <p class="section-sub">Features below reflect implemented code in the current MySMS build. MMS and RCS multimedia messaging are not supported.</p>
+        <div class="section-head">
+          <span class="eyebrow-pill">Key features</span>
+          <h2>Everything important.<br>Nothing unnecessary.</h2>
+          <p class="section-sub">Thoughtfully designed tools to make your SMS experience smarter, safer and more useful.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-lavender">
+            <div>
+              <div class="bento-icon ic-lav" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+              <h3>Smart Inbox</h3>
+              <p>Automatically organize messages into Personal, Transactions, Updates and Starred tabs.</p>
+            </div>
+            <div class="bento-chips" aria-hidden="true">
+              <div class="b-chip">&#128100; Personal</div>
+              <div class="b-chip">&#128179; Transactions</div>
+              <div class="b-chip">&#127991;&#65039; Starred</div>
+              <div class="b-chip">&#128276; Updates</div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-mint">
+            <div>
+              <div class="bento-icon ic-mint" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V12"/><path d="M12 20V4"/><path d="M19 20v-6"/></svg></div>
+              <h3>Transaction Insights</h3>
+              <p>Track your debits, credits, bills and spending, all from your SMS messages.</p>
+            </div>
+            <div class="bento-insight-card" aria-hidden="true">
+              <div class="bi-lbl">This Month</div>
+              <div class="bi-val">&#8377;42,560</div>
+              <div class="bi-up">&uarr; 12% vs last month</div>
+              <svg class="bi-spark" viewBox="0 0 160 40" fill="none">
+                <path d="M2 34 C24 32, 36 22, 56 26 C76 30, 86 16, 108 18 C128 20, 138 6, 158 10 L158 40 L2 40 Z" fill="rgba(22,163,74,0.18)"/>
+                <path d="M2 34 C24 32, 36 22, 56 26 C76 30, 86 16, 108 18 C128 20, 138 6, 158 10" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="bento-card bento-peach">
+            <div>
+              <div class="bento-icon ic-peach" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+              <h3>OTP &amp; Security</h3>
+              <p>Quickly view, copy and manage OTPs with preview masking, plus spam and scam protection.</p>
+            </div>
+            <div class="bento-otp-card" aria-hidden="true">
+              <div class="bo-top">OTP &bull; Demo Bank</div>
+              <div class="bo-code">458921</div>
+              <div class="bo-pill">&#10003; Sensitive copy flag</div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-sky">
+            <div>
+              <div class="bento-icon ic-sky" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/></svg></div>
+              <h3>Dual SIM Support</h3>
+              <p>Works seamlessly with two SIM cards, with per-SIM filters and sending labels.</p>
+            </div>
+            <div class="bento-sims" aria-hidden="true">
+              <div class="sim-card sim-1"><div class="sim-chip"></div><div><strong>SIM 1</strong><span>Personal</span></div></div>
+              <div class="sim-card sim-2"><div class="sim-chip"></div><div><strong>SIM 2</strong><span>Work</span></div></div>
+            </div>
+          </article>
+        </div>
+
         <div class="grid-3">
-          <article class="card"><h3>Smart inbox organization</h3><p>Automatic local sorting into Personal, Transactions, Updates, and Starred tabs with unread filtering.</p></article>
-          <article class="card"><h3>Fast local search</h3><p>On-device FTS4 full-text index with literal fallback for symbols, plus bank account and amount filters.</p></article>
-          <article class="card"><h3>On-device transaction insights</h3><p>Monthly cashflow estimates, bank account grouping, masked credit card summaries, and CSV export.</p></article>
-          <article class="card"><h3>OTP convenience &amp; masking</h3><p>Preview masking, quick copy with Android sensitive clipboard flags, and optional confirmation before read-aloud.</p></article>
-          <article class="card"><h3>Reminders &amp; delivery timelines</h3><p>Local bill reminders using AlarmManager and SMS-derived delivery timelines with source-message drilldown.</p></article>
-          <article class="card"><h3>Dual-SIM &amp; sender grouping</h3><p>Per-SIM filtering and sending labels, optional sender grouping, pinned chats, bulk actions, and Recycle Bin.</p></article>
-          <article class="card"><h3>Local safety &amp; spam controls</h3><p>Suspicious header/link warnings, blocked senders list, Spam folder, and optional app-notification muting.</p></article>
-          <article class="card"><h3>Themes &amp; regional languages</h3><p>Light/dark/system modes, chat theme presets, adjustable font sizes, and UI strings in English, Kannada, Hindi, Telugu, and Tamil.</p></article>
-          <article class="card"><h3>Encrypted SMS archives</h3><p>Optional user-triggered AES-256-GCM backup files (<code>.mysmsenc</code>) with password-derived keys and duplicate-safe restore.</p></article>
+          <article class="card"><h3>Fast local FTS4 search</h3><p>On-device full-text index with literal fallback plus bank account and amount filters.</p></article>
+          <article class="card"><h3>Reminders &amp; delivery timelines</h3><p>Local bill reminders via AlarmManager and SMS-derived order timelines linked to source messages.</p></article>
+          <article class="card"><h3>Sender grouping &amp; Recycle Bin</h3><p>Optional sender grouping, pinned chats, bulk actions, and recoverable 30-day Recycle Bin.</p></article>
+          <article class="card"><h3>Themes &amp; regional languages</h3><p>Light/dark/system themes, chat presets, font scaling, and English, Kannada, Hindi, Telugu &amp; Tamil UI.</p></article>
+          <article class="card"><h3>Encrypted SMS archives</h3><p>Optional AES-256-GCM <code>.mysmsenc</code> backups with password-derived keys and duplicate-safe restore.</p></article>
+          <article class="card"><h3>SMS-only simplicity</h3><p>Built strictly for fast, private text SMS. MMS and RCS multimedia messaging are not supported.</p></article>
         </div>
       </div>
     </section>
 
-    <section id="screenshots" class="section">
+    <section id="screenshots" class="section section-alt">
       <div class="container">
-        <h2>Product screenshots</h2>
-        <p class="section-sub">Safe synthetic screenshots will be added here before public launch. No fabricated UI is presented as real.</p>
+        <div class="section-head">
+          <span class="eyebrow-pill">Screenshots</span>
+          <h2>Real app captures</h2>
+          <p class="section-sub">Captured from physical Android devices using synthetic demo messages only &mdash; placeholders until uploaded.</p>
+        </div>
         <div class="grid-3">
           <div class="shot-card"><span class="placeholder-tag">Placeholder 1</span><strong>Smart Inbox &amp; Pinned Chats</strong><p>Light &amp; dark theme capture with synthetic demo senders.</p></div>
           <div class="shot-card"><span class="placeholder-tag">Placeholder 2</span><strong>Transaction Insights &amp; Accounts</strong><p>Monthly debits/credits and masked account grouping.</p></div>
@@ -83,24 +268,31 @@
       </div>
     </section>
 
-    <section id="privacy" class="section">
+    <section id="privacy" class="section section-alt">
       <div class="container">
-        <h2>Privacy by architecture</h2>
-        <p class="section-sub">MySMS declares <strong>no <code>INTERNET</code> permission</strong>. Message parsing, search, reminders, and insights run locally on your device.</p>
+        <div class="section-head">
+          <span class="eyebrow-pill">Privacy</span>
+          <h2>Privacy by architecture</h2>
+          <p class="section-sub">MySMS declares <strong>no <code>INTERNET</code> permission</strong>. Parsing, search, reminders, and insights run locally on your phone.</p>
+        </div>
         <div class="grid-3">
           <article class="card"><h3>No backend or tracking</h3><p>No user accounts, analytics, ads, crash-reporting SDKs, or cloud sync servers.</p></article>
           <article class="card"><h3>Honest storage model</h3><p>Active cache uses Android's private Room SQLite sandbox (not separately encrypted). Exported <code>.mysmsenc</code> archives use AES-256-GCM.</p></article>
           <article class="card"><h3>Android backup excluded</h3><p>Local SMS cache and preference files are excluded from Android cloud backup and device transfer rules.</p></article>
         </div>
-        <p style="margin-top: 1.25rem;"><a href="./privacy.html">Read the full Privacy Policy draft &rarr;</a></p>
+        <p style="text-align: center; margin-top: 1.5rem;"><a href="./privacy.html"><strong>Read the full Privacy Policy draft &rarr;</strong></a></p>
       </div>
     </section>
 
-    <section id="download" class="section">
+    <section id="download" class="section section-alt">
       <div class="container">
-        <h2>Download MySMS</h2>
+        <div class="section-head">
+          <span class="eyebrow-pill">Download</span>
+          <h2>Get MySMS v1.0</h2>
+          <p class="section-sub">Official signed APKs are published exclusively on GitHub Releases. Verify the SHA-256 checksum before installing.</p>
+        </div>
+
         <div class="download-panel">
-          <p style="margin-top: 0;">Official signed APKs are published exclusively on GitHub Releases. Verify the SHA-256 checksum before installing.</p>
           <div class="meta-grid">
             <div><span class="meta-label">Version</span><span class="meta-value">v1.0 (2026-12-23)</span></div>
             <div><span class="meta-label">Minimum Android</span><span class="meta-value">Android 7.0 (API 24)</span></div>
@@ -109,42 +301,71 @@
             <div style="grid-column: 1 / -1;"><span class="meta-label">SHA-256 Checksum</span><span class="meta-value"><code>da0742d147a61d6604a2423d1b5e912982d3d36e9c81bcd058930e04b4974efe</code></span></div>
           </div>
           <div class="cta-row">
-            <a class="btn btn-primary" href="https://github.com/gangappa/mysms-public/releases/download/v1.0/MySMS-v1.0-release.apk" rel="noopener">Download MySMS v1.0 APK</a>
-            <a class="btn btn-secondary" href="https://github.com/gangappa/mysms-public/releases/latest" rel="noopener">Release notes &amp; SHA256SUMS.txt</a>
+            <a class="btn btn-primary" href="https://github.com/gangappa/mysms-public/releases/download/v1.0/MySMS-v1.0-release.apk" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              <span>Download MySMS v1.0 APK</span>
+            </a>
+            <a class="btn btn-outline" href="https://github.com/gangappa/mysms-public/releases/latest" rel="noopener">Release notes &amp; SHA256SUMS.txt</a>
           </div>
           <div class="notice" role="note">
             <strong>Sideloading notice:</strong> Because MySMS is not on Google Play, Android will ask you to allow installations from your chosen browser or file manager. Only download from the official GitHub repository above, and do not disable Android Play Protect.
           </div>
         </div>
 
-        <h3 style="margin-top: 2rem;">Install instructions</h3>
+        <h3 style="margin: 2rem 0 0.75rem; font-size: 1.2rem;">Install instructions</h3>
         <ol class="steps">
-          <li>Open the official GitHub Releases page and download <code>MySMS-v&lt;version&gt;-release.apk</code> and <code>SHA256SUMS.txt</code>.</li>
+          <li>Open the official GitHub Releases page and download <code>MySMS-v1.0-release.apk</code> and <code>SHA256SUMS.txt</code>.</li>
           <li>Verify the file checksum matches <code>SHA256SUMS.txt</code> and check that the package name is <code>com.gangappa.mysms</code>.</li>
           <li>Tap the APK to install. When Android prompts you, allow installation for that specific source only.</li>
           <li>Open MySMS, grant SMS permissions (contacts/phone/notifications are optional), and optionally set MySMS as your default SMS app.</li>
-          <li>To update later, download the newer signed release manually from GitHub Releases.</li>
+          <li>To update later, download newer signed releases manually from GitHub Releases.</li>
         </ol>
       </div>
     </section>
 
-    <section id="faq" class="section">
+    <section id="faq" class="section section-alt">
       <div class="container">
-        <h2>Frequently asked questions</h2>
-        <details><summary>Is MySMS free?</summary><p>Yes. It runs locally with zero subscription fees, ads, or paid cloud infrastructure.</p></details>
-        <details><summary>Does it need internet access?</summary><p>No. The Android app does not request the <code>INTERNET</code> permission. Links inside SMS open in your browser only when you tap them.</p></details>
-        <details><summary>What permissions are needed?</summary><p>SMS read/receive/send for messaging. Contacts (names/photos), Phone State (dual-SIM detection), and Notifications are optional.</p></details>
-        <details><summary>Does it support MMS or RCS?</summary><p>No. MySMS focuses on text SMS only.</p></details>
-        <details><summary>How are updates delivered?</summary><p>Manually through GitHub Releases. There are no automatic Google Play updates or silent self-installs.</p></details>
-        <details><summary>Does it work with two SIM cards?</summary><p>Yes. You can filter the inbox by SIM 1 / SIM 2 and pick a preferred sending SIM.</p></details>
-        <details><summary>How can I verify the APK?</summary><p>Run <code>sha256sum MySMS-v&lt;version&gt;-release.apk</code> and compare against <code>SHA256SUMS.txt</code> from the same GitHub Release.</p></details>
+        <div class="section-head">
+          <span class="eyebrow-pill">FAQ</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details><summary>Is MySMS free?</summary><p>Yes. It runs locally with zero subscription fees, ads, or paid cloud infrastructure.</p></details>
+          <details><summary>Does it need internet access?</summary><p>No. The Android app does not request the <code>INTERNET</code> permission. Links inside SMS open in your browser only when you tap them.</p></details>
+          <details><summary>What permissions are needed?</summary><p>SMS read/receive/send for messaging. Contacts (names/photos), Phone State (dual-SIM detection), and Notifications are optional.</p></details>
+          <details><summary>Does it support MMS or RCS?</summary><p>No. MySMS focuses on text SMS only.</p></details>
+          <details><summary>How are updates delivered?</summary><p>Manually through GitHub Releases. There are no automatic Google Play updates or silent self-installs.</p></details>
+          <details><summary>Does it work with two SIM cards?</summary><p>Yes. You can filter the inbox by SIM 1 / SIM 2 and pick a preferred sending SIM.</p></details>
+          <details><summary>How can I verify the APK?</summary><p>Run <code>sha256sum MySMS-v1.0-release.apk</code> and compare against <code>SHA256SUMS.txt</code> from the same GitHub Release.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner-wrap">
+      <div class="container">
+        <div class="cta-banner">
+          <img class="cta-logo" src="./assets/logo.svg" alt="" width="78" height="78">
+          <div>
+            <h2>Download MySMS for Android</h2>
+            <p>A powerful, private and free SMS app.</p>
+            <div class="cta-pills">
+              <span>&#10003; 100% Free</span>
+              <span>&#9889; Lightweight (2.6 MB)</span>
+              <span>&#8635; GitHub Releases</span>
+            </div>
+          </div>
+          <a class="btn btn-white" href="https://github.com/gangappa/mysms-public/releases/download/v1.0/MySMS-v1.0-release.apk" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            <span class="btn-text-stack">Download APK<span class="btn-sub">Latest v1.0 &bull; Android 7.0+</span></span>
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-row">
-      <span>MySMS · Proprietary app source (kept private). Website &amp; public releases hosted on GitHub.</span>
+      <span>MySMS &bull; Proprietary app source (kept private). Website &amp; public releases hosted on GitHub.</span>
       <div class="footer-links">
         <a href="./privacy.html">Privacy Policy</a>
         <a href="https://github.com/gangappa/mysms-public/releases" rel="noopener">GitHub Releases</a>

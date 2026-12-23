@@ -2,12 +2,15 @@
   const root = document.documentElement;
   const toggle = document.getElementById("theme-toggle");
   const modes = ["system", "light", "dark"];
-  const labels = { system: "Theme: System", light: "Theme: Light", dark: "Theme: Dark" };
+  const labels = { system: "System", light: "Light", dark: "Dark" };
 
   function applyTheme(mode) {
     if (mode === "system") root.removeAttribute("data-theme");
     else root.setAttribute("data-theme", mode);
-    if (toggle) toggle.textContent = labels[mode] || labels.system;
+    if (toggle) {
+      toggle.textContent = labels[mode] || labels.system;
+      toggle.setAttribute("aria-label", `Color theme: ${labels[mode] || labels.system}. Click to switch.`);
+    }
   }
 
   let current = "system";
