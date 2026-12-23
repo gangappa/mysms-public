@@ -72,83 +72,20 @@
         </div>
 
         <div>
-          <div class="phone-stage" role="img" aria-label="Illustrative preview of MySMS inbox and transaction insights using synthetic demo data">
-            <div class="phone-device phone-main" aria-hidden="true">
-              <div class="phone-notch"></div>
-              <div class="phone-status"><span>7:19</span><span>5G &#9646;</span></div>
-              <div class="pm-header">
-                <div class="pm-brand"><img src="./assets/logo.svg" alt=""><span>MySMS</span></div>
-                <div class="pm-icons"><span>&#9906;</span><span>&#8942;</span></div>
-              </div>
-              <div class="pm-tabs">
-                <span class="pm-tab active">All</span>
-                <span class="pm-tab">Personal</span>
-                <span class="pm-tab">Transactions</span>
-                <span class="pm-tab">Updates</span>
-              </div>
-              <div class="pm-list">
-                <div class="pm-row">
-                  <div class="pm-avatar av-bank">HB</div>
-                  <div><div class="pm-sender">Demo Bank</div><div class="pm-snippet">A/c **3045 debited by &#8377;2,500 on 18 Dec. Bal: &#8377;48,320.</div></div>
-                  <div class="pm-meta"><span class="pm-time">6:47 PM</span><span class="pm-badge">2</span></div>
-                </div>
-                <div class="pm-row">
-                  <div class="pm-avatar av-tel">TC</div>
-                  <div><div class="pm-sender">Telecom</div><div class="pm-snippet">Your plan has been renewed for 28 days.</div></div>
-                  <div class="pm-meta"><span class="pm-time">5:20 PM</span></div>
-                </div>
-                <div class="pm-row">
-                  <div class="pm-avatar av-ord">ST</div>
-                  <div><div class="pm-sender">Store</div><div class="pm-snippet">Order #A34567 shipped. Track: <span class="pm-link">example.test/t</span></div></div>
-                  <div class="pm-meta"><span class="pm-time">3:18 PM</span></div>
-                </div>
-                <div class="pm-row">
-                  <div class="pm-avatar av-otp">OT</div>
-                  <div><div class="pm-sender">OTP &bull; Bank</div><div class="pm-snippet">Your OTP is &bull;&bull;&bull;&bull;&bull;&bull;. Valid for 10 minutes.</div></div>
-                  <div class="pm-meta"><span class="pm-time">1:02 PM</span></div>
-                </div>
-                <div class="pm-row">
-                  <div class="pm-avatar av-bill">BB</div>
-                  <div><div class="pm-sender">Broadband</div><div class="pm-snippet">Bill of &#8377;799 is due on 25 Dec.</div></div>
-                  <div class="pm-meta"><span class="pm-time">10:14 AM</span></div>
-                </div>
-              </div>
-              <div class="pm-fab">&#9998;</div>
-              <div class="pm-bottom">
-                <span class="active">Messages</span>
-                <span>Insights</span>
-                <span>Dates</span>
-                <span>Settings</span>
-              </div>
+          <div class="phone-stage" aria-label="Real MySMS Android app screenshots using synthetic demo data">
+            <div class="phone-device phone-main">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <img class="phone-screen shot-light" src="./assets/shot-inbox.webp" alt="MySMS Smart Inbox screen (light theme) with synthetic demo messages, pinned chats, red debit and green credit badges, and masked OTP preview" width="540" height="1080" decoding="async">
+              <img class="phone-screen shot-dark" src="./assets/shot-inbox-dark.webp" alt="MySMS Smart Inbox screen (dark theme) with synthetic demo messages, pinned chats, red debit and green credit badges, and masked OTP preview" width="540" height="1080" decoding="async">
             </div>
 
-            <div class="phone-device phone-back" aria-hidden="true">
-              <div class="phone-notch"></div>
-              <div class="phone-status"><span>7:19</span><span>&#9646;</span></div>
-              <div class="pi-head"><span>&larr;</span><span>Transaction Insights</span></div>
-              <div class="pi-pills">
-                <span class="pi-pill">7D</span>
-                <span class="pi-pill active">30D</span>
-                <span class="pi-pill">Custom</span>
-              </div>
-              <div class="pi-card">
-                <div class="pi-label">This Month</div>
-                <div class="pi-amount">&#8377;42,560</div>
-                <div class="pi-trend">&uarr; 12% vs last month</div>
-              </div>
-              <div class="pi-stat debit"><span>&uarr; Debited</span><span>&#8377;34,200</span></div>
-              <div class="pi-stat credit"><span>&darr; Credited</span><span>&#8377;8,360</span></div>
-              <div class="pi-bars">
-                <div class="pi-bar" style="height:34%"></div>
-                <div class="pi-bar" style="height:48%"></div>
-                <div class="pi-bar" style="height:64%"></div>
-                <div class="pi-bar" style="height:78%"></div>
-                <div class="pi-bar" style="height:96%"></div>
-              </div>
-              <div class="pi-months"><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+            <div class="phone-device phone-back">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <img class="phone-screen shot-light" src="./assets/shot-insights.webp" alt="MySMS Transaction Insights screen (light theme) showing masked accounts and monthly net cashflow using synthetic demo data" width="540" height="1080" decoding="async">
+              <img class="phone-screen shot-dark" src="./assets/shot-insights-dark.webp" alt="MySMS Transaction Insights screen (dark theme) showing masked accounts and monthly net cashflow using synthetic demo data" width="540" height="1080" decoding="async">
             </div>
           </div>
-          <p class="preview-caption">Illustrative UI preview using synthetic sample data &mdash; real device captures coming to Screenshots.</p>
+          <p class="preview-caption">Real MySMS Android UI rendered with synthetic demo data &mdash; zero personal messages.</p>
         </div>
       </section>
 
@@ -258,12 +195,33 @@
         <div class="section-head">
           <span class="eyebrow-pill">Screenshots</span>
           <h2>Real app captures</h2>
-          <p class="section-sub">Captured from physical Android devices using synthetic demo messages only &mdash; placeholders until uploaded.</p>
+          <p class="section-sub">Rendered directly from MySMS Jetpack Compose screens on Android using synthetic demo data only.</p>
         </div>
-        <div class="grid-3">
-          <div class="shot-card"><span class="placeholder-tag">Placeholder 1</span><strong>Smart Inbox &amp; Pinned Chats</strong><p>Light &amp; dark theme capture with synthetic demo senders.</p></div>
-          <div class="shot-card"><span class="placeholder-tag">Placeholder 2</span><strong>Transaction Insights &amp; Accounts</strong><p>Monthly debits/credits and masked account grouping.</p></div>
-          <div class="shot-card"><span class="placeholder-tag">Placeholder 3</span><strong>Reminders, Cards &amp; Deliveries</strong><p>Local bill reminders, masked cards, and order timelines.</p></div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <div class="gallery-frame"><img src="./assets/shot-inbox.webp" alt="MySMS Smart Inbox in light theme with pinned messages, masked OTP, debit and credit badges" width="540" height="1080" loading="lazy" decoding="async"></div>
+            <figcaption><strong>Smart Inbox (Light)</strong><span>Pinned chats, masked OTP &amp; colored badges</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="gallery-frame"><img src="./assets/shot-inbox-dark.webp" alt="MySMS Smart Inbox in dark theme with pinned messages, masked OTP, debit and credit badges" width="540" height="1080" loading="lazy" decoding="async"></div>
+            <figcaption><strong>Smart Inbox (Dark)</strong><span>Material 3 dark theme with high contrast</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="gallery-frame"><img src="./assets/shot-insights.webp" alt="MySMS Transaction Insights in light theme showing masked bank accounts and net cashflow" width="540" height="1080" loading="lazy" decoding="async"></div>
+            <figcaption><strong>Transaction Insights (Light)</strong><span>Masked account grouping &amp; net cashflow</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="gallery-frame"><img src="./assets/shot-insights-dark.webp" alt="MySMS Transaction Insights in dark theme showing masked bank accounts and net cashflow" width="540" height="1080" loading="lazy" decoding="async"></div>
+            <figcaption><strong>Transaction Insights (Dark)</strong><span>Local cashflow filters &amp; search</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="gallery-frame"><img src="./assets/shot-reminders.webp" alt="MySMS Reminders and dates screen listing upcoming bills and credit card due dates" width="540" height="1080" loading="lazy" decoding="async"></div>
+            <figcaption><strong>Reminders &amp; Dates</strong><span>Upcoming bills with local alarm chips</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="gallery-frame"><img src="./assets/shot-deliveries.webp" alt="MySMS Deliveries timeline grouping SMS order placed, shipped, out for delivery, and delivered events" width="540" height="1080" loading="lazy" decoding="async"></div>
+            <figcaption><strong>Delivery Tracker</strong><span>SMS-derived order timelines</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
