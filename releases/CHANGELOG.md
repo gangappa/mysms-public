@@ -1,5 +1,10 @@
 # MySMS Release Changelog
 
+## v1.1 (2026-12-23)
+- Updated Android launcher icon to match the violet 3-dot MySMS website logo (adaptive, night, monochrome themed, and legacy WebP icons).
+- Package: `com.gangappa.mysms` (`versionCode 2`), Min SDK: 24 (Android 7.0+), Size: `2.7 MB`.
+- APK SHA-256: `00ed897c6e4b092318d1e5e9a6ef6cfb7f9cdce52a6ded8f8607fc14d0539078`.
+
 ## v1.0 (2026-12-23)
 - Initial public signed release (`com.gangappa.mysms`, `versionCode 1`, R8-optimized, 2.6 MB, Android 7.0+).
 - APK SHA-256: `da0742d147a61d6604a2423d1b5e912982d3d36e9c81bcd058930e04b4974efe`
