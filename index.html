@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MySMS — Your messages. Smarter, safer, simpler.</title>
+  <meta name="description" content="An Android SMS app built for clearer conversations, fast on-device search, transaction insights, and privacy-conscious organization. No internet permission required.">
+  <link rel="canonical" href="https://gangappa.github.io/mysms-public/">
+  <meta property="og:title" content="MySMS for Android">
+  <meta property="og:description" content="Clearer conversations, faster local search, and privacy-conscious SMS organization. No backend, no ads, no trackers.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gangappa.github.io/mysms-public/">
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="./">
+        <img src="./assets/logo.svg" alt="" width="32" height="32">
+        <span>MySMS</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#faq">FAQ</a>
+        <a href="#download">Download</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch color theme">Theme: System</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Android 7.0+ · No Internet Permission</span>
+          <h1>Your messages. Smarter, safer, simpler.</h1>
+          <p class="lead">An Android SMS experience designed for clearer conversations, faster search and privacy-conscious organization — running locally on your device.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#download">Download for Android</a>
+            <a class="btn btn-secondary" href="#features">Explore features</a>
+          </div>
+        </div>
+        <div class="phone-frame" role="img" aria-label="Placeholder for MySMS inbox screenshot using synthetic demo messages">
+          <span class="placeholder-tag">Screenshot placeholder</span>
+          <strong>Inbox Preview</strong>
+          <p style="color: var(--muted); font-size: 0.9rem; margin: 0;">Replace with a real MySMS screenshot captured using synthetic messages (no personal SMS, OTPs, or account numbers).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Built for everyday SMS clarity</h2>
+        <p class="section-sub">Features below reflect implemented code in the current MySMS build. MMS and RCS multimedia messaging are not supported.</p>
+        <div class="grid-3">
+          <article class="card"><h3>Smart inbox organization</h3><p>Automatic local sorting into Personal, Transactions, Updates, and Starred tabs with unread filtering.</p></article>
+          <article class="card"><h3>Fast local search</h3><p>On-device FTS4 full-text index with literal fallback for symbols, plus bank account and amount filters.</p></article>
+          <article class="card"><h3>On-device transaction insights</h3><p>Monthly cashflow estimates, bank account grouping, masked credit card summaries, and CSV export.</p></article>
+          <article class="card"><h3>OTP convenience &amp; masking</h3><p>Preview masking, quick copy with Android sensitive clipboard flags, and optional confirmation before read-aloud.</p></article>
+          <article class="card"><h3>Reminders &amp; delivery timelines</h3><p>Local bill reminders using AlarmManager and SMS-derived delivery timelines with source-message drilldown.</p></article>
+          <article class="card"><h3>Dual-SIM &amp; sender grouping</h3><p>Per-SIM filtering and sending labels, optional sender grouping, pinned chats, bulk actions, and Recycle Bin.</p></article>
+          <article class="card"><h3>Local safety &amp; spam controls</h3><p>Suspicious header/link warnings, blocked senders list, Spam folder, and optional app-notification muting.</p></article>
+          <article class="card"><h3>Themes &amp; regional languages</h3><p>Light/dark/system modes, chat theme presets, adjustable font sizes, and UI strings in English, Kannada, Hindi, Telugu, and Tamil.</p></article>
+          <article class="card"><h3>Encrypted SMS archives</h3><p>Optional user-triggered AES-256-GCM backup files (<code>.mysmsenc</code>) with password-derived keys and duplicate-safe restore.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section">
+      <div class="container">
+        <h2>Product screenshots</h2>
+        <p class="section-sub">Safe synthetic screenshots will be added here before public launch. No fabricated UI is presented as real.</p>
+        <div class="grid-3">
+          <div class="shot-card"><span class="placeholder-tag">Placeholder 1</span><strong>Smart Inbox &amp; Pinned Chats</strong><p>Light &amp; dark theme capture with synthetic demo senders.</p></div>
+          <div class="shot-card"><span class="placeholder-tag">Placeholder 2</span><strong>Transaction Insights &amp; Accounts</strong><p>Monthly debits/credits and masked account grouping.</p></div>
+          <div class="shot-card"><span class="placeholder-tag">Placeholder 3</span><strong>Reminders, Cards &amp; Deliveries</strong><p>Local bill reminders, masked cards, and order timelines.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section">
+      <div class="container">
+        <h2>Privacy by architecture</h2>
+        <p class="section-sub">MySMS declares <strong>no <code>INTERNET</code> permission</strong>. Message parsing, search, reminders, and insights run locally on your device.</p>
+        <div class="grid-3">
+          <article class="card"><h3>No backend or tracking</h3><p>No user accounts, analytics, ads, crash-reporting SDKs, or cloud sync servers.</p></article>
+          <article class="card"><h3>Honest storage model</h3><p>Active cache uses Android's private Room SQLite sandbox (not separately encrypted). Exported <code>.mysmsenc</code> archives use AES-256-GCM.</p></article>
+          <article class="card"><h3>Android backup excluded</h3><p>Local SMS cache and preference files are excluded from Android cloud backup and device transfer rules.</p></article>
+        </div>
+        <p style="margin-top: 1.25rem;"><a href="./privacy.html">Read the full Privacy Policy draft &rarr;</a></p>
+      </div>
+    </section>
+
+    <section id="download" class="section">
+      <div class="container">
+        <h2>Download MySMS</h2>
+        <div class="download-panel">
+          <p style="margin-top: 0;">Official signed APKs are published exclusively on GitHub Releases once released. Verify the SHA-256 checksum before installing.</p>
+          <div class="meta-grid">
+            <div><span class="meta-label">Version</span><span class="meta-value">Pending v1.0 release</span></div>
+            <div><span class="meta-label">Minimum Android</span><span class="meta-value">Android 7.0 (API 24)</span></div>
+            <div><span class="meta-label">Package ID</span><span class="meta-value">com.gangappa.mysms</span></div>
+            <div><span class="meta-label">APK Size (unsigned R8 check)</span><span class="meta-value">~2.6 MB</span></div>
+            <div style="grid-column: 1 / -1;"><span class="meta-label">SHA-256 Checksum</span><span class="meta-value">Published in SHA256SUMS.txt on GitHub Releases after signing</span></div>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/gangappa/mysms-public/releases/latest" rel="noopener">View latest release on GitHub</a>
+            <a class="btn btn-secondary" href="https://github.com/gangappa/mysms-public/releases" rel="noopener">All releases &amp; notes</a>
+          </div>
+          <div class="notice" role="note">
+            <strong>Sideloading notice:</strong> Because MySMS is not on Google Play, Android will ask you to allow installations from your chosen browser or file manager. Only download from the official GitHub repository above, and do not disable Android Play Protect.
+          </div>
+        </div>
+
+        <h3 style="margin-top: 2rem;">Install instructions</h3>
+        <ol class="steps">
+          <li>Open the official GitHub Releases page and download <code>MySMS-v&lt;version&gt;-release.apk</code> and <code>SHA256SUMS.txt</code>.</li>
+          <li>Verify the file checksum matches <code>SHA256SUMS.txt</code> and check that the package name is <code>com.gangappa.mysms</code>.</li>
+          <li>Tap the APK to install. When Android prompts you, allow installation for that specific source only.</li>
+          <li>Open MySMS, grant SMS permissions (contacts/phone/notifications are optional), and optionally set MySMS as your default SMS app.</li>
+          <li>To update later, download the newer signed release manually from GitHub Releases.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <h2>Frequently asked questions</h2>
+        <details><summary>Is MySMS free?</summary><p>Yes. It runs locally with zero subscription fees, ads, or paid cloud infrastructure.</p></details>
+        <details><summary>Does it need internet access?</summary><p>No. The Android app does not request the <code>INTERNET</code> permission. Links inside SMS open in your browser only when you tap them.</p></details>
+        <details><summary>What permissions are needed?</summary><p>SMS read/receive/send for messaging. Contacts (names/photos), Phone State (dual-SIM detection), and Notifications are optional.</p></details>
+        <details><summary>Does it support MMS or RCS?</summary><p>No. MySMS focuses on text SMS only.</p></details>
+        <details><summary>How are updates delivered?</summary><p>Manually through GitHub Releases. There are no automatic Google Play updates or silent self-installs.</p></details>
+        <details><summary>Does it work with two SIM cards?</summary><p>Yes. You can filter the inbox by SIM 1 / SIM 2 and pick a preferred sending SIM.</p></details>
+        <details><summary>How can I verify the APK?</summary><p>Run <code>sha256sum MySMS-v&lt;version&gt;-release.apk</code> and compare against <code>SHA256SUMS.txt</code> from the same GitHub Release.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>MySMS · Proprietary app source (kept private). Website &amp; public releases hosted on GitHub.</span>
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="https://github.com/gangappa/mysms-public/releases" rel="noopener">GitHub Releases</a>
+      </div>
+    </div>
+  </footer>
+  <script src="./app.js" defer></script>
+</body>
+</html>

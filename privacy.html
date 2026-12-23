@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — MySMS</title>
+  <meta name="description" content="Privacy Policy for MySMS for Android.">
+  <link rel="canonical" href="https://gangappa.github.io/mysms-public/privacy.html">
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="./"><img src="./assets/logo.svg" alt="" width="32" height="32"><span>MySMS</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./">Home</a>
+        <a href="./#download">Download</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch color theme">Theme: System</button>
+      </nav>
+    </div>
+  </header>
+  <main class="container" style="padding: 2.5rem 0 4rem; max-width: 74ch;">
+    <h1>Privacy Policy (Draft)</h1>
+    <p style="color: var(--muted);">App package: <code>com.gangappa.mysms</code> · Effective date: Pending v1.0 release</p>
+    <h2>Local-only processing</h2>
+    <p>MySMS declares no <code>INTERNET</code> permission. All SMS parsing, OTP detection, transaction insights, reminders, delivery timelines, search indexing (FTS4), scam warnings, and spam filtering happen locally on your device. There is no backend, analytics SDK, ad network, or account system.</p>
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>SMS (read, receive, send):</strong> Core messaging features.</li>
+      <li><strong>Contacts (optional):</strong> Display contact names and photos locally.</li>
+      <li><strong>Phone state (optional):</strong> Detect active SIM slots for dual-SIM use.</li>
+      <li><strong>Notifications &amp; Vibrate (optional):</strong> Message and reminder alerts.</li>
+    </ul>
+    <h2>Storage &amp; encryption</h2>
+    <p>The active local cache is stored inside Android's private Room SQLite sandbox (not separately encrypted by MySMS; protected by your device lock screen). Database and preference files are excluded from Android cloud backup and device transfer rules. Optional <code>.mysmsenc</code> backups use AES-256-GCM with PBKDF2WithHmacSHA256 and never store passwords.</p>
+    <h2>External interactions</h2>
+    <p>Links inside messages open external browsers only when you tap them (with warnings for suspicious links). Read aloud uses your device's installed Text-to-Speech engine, which may offer cloud voices depending on your Android settings.</p>
+    <h2>Website</h2>
+    <p>This static website sets no tracking cookies and loads no third-party scripts or fonts. GitHub Pages hosting may log standard HTTP requests under GitHub's Privacy Statement.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span><a href="./">&larr; Back to MySMS</a></span>
+      <span>Contact: pending public release</span>
+    </div>
+  </footer>
+  <script src="./app.js" defer></script>
+</body>
+</html>

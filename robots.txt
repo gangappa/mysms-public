@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gangappa.github.io/mysms-public/sitemap.xml
