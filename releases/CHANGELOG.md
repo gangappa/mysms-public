@@ -1,5 +1,11 @@
 # MySMS Release Changelog
 
+## v1.3-app (2026-12-24)
+- Switched package ID to `com.gangappa.mysms.app` for a fresh PhonePe Indus Appstore listing (uninstall earlier `com.gangappa.mysms` builds before installing).
+- Fixed `AppIconSwitcher` to resolve `<activity-alias>` names against Gradle namespace (`com.gangappa.mysms`).
+- Version: `1.3` (`versionCode 4`), Min SDK: 24 (Android 7.0+), Size: `2.7 MB`.
+- APK SHA-256: `5e2c066267db4f7e08bd233c3bae1bd803965da6ba57b44d2777b33ce534e4ed`.
+
 ## v1.3 (2026-12-24)
 - Fixed launcher icon padding inside circular/adaptive masks.
 - Added 6 selectable app icons with matching app themes (**Violet, Blue, Teal, Green, Black monochrome, White monochrome**) in **Settings → Appearance → App icon & theme**.
