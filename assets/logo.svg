@@ -1,19 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="MySMS logo">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#8b6eff"/>
-      <stop offset="55%" stop-color="#6137f5"/>
-      <stop offset="100%" stop-color="#4721d6"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="18" fill="url(#bg)"/>
-  <rect x="2" y="2" width="60" height="30" rx="16" fill="url(#shine)"/>
-  <path d="M16 25c0-6.6 7.2-12 16-12s16 5.4 16 12-7.2 12-16 12c-1.8 0-3.6-.2-5.2-.7l-6.8 4.2c-.8.5-1.8-.2-1.6-1.1l1.1-5.1C17.3 31.8 16 28.5 16 25z" fill="#ffffff"/>
-  <circle cx="25.5" cy="25" r="2.3" fill="#5b34ea"/>
-  <circle cx="32" cy="25" r="2.3" fill="#5b34ea"/>
-  <circle cx="38.5" cy="25" r="2.3" fill="#5b34ea"/>
+  <rect width="64" height="64" rx="16" fill="#5b34ea"/>
+  <path fill="#ffffff" fill-rule="evenodd" d="M22.76,20.12 H36.84 A8.8,8.8 0 0 1 45.64,28.92 V34.20 A8.8,8.8 0 0 1 36.84,43.00 H22.76 L15.28,48.81 Q13.96,49.86 13.96,48.10 V28.92 A8.8,8.8 0 0 1 22.76,20.12 Z M23.48,30.59 L22.84,30.21 L22.11,30.1 L21.39,30.28 L20.79,30.72 L20.41,31.36 L20.3,32.09 L20.48,32.81 L20.92,33.41 L27.8,39.66 L38.58,28.31 L38.97,27.68 L39.1,26.95 L38.94,26.23 L38.51,25.62 L37.88,25.23 L37.15,25.1 L36.43,25.26 L35.82,25.69 L27.6,34.34 Z M45.5,11.9 L46.77,16.23 L51.1,17.5 L46.77,18.77 L45.5,23.1 L44.23,18.77 L39.9,17.5 L44.23,16.23 Z M51.8,22.2 L52.47,24.53 L54.8,25.2 L52.47,25.87 L51.8,28.2 L51.13,25.87 L48.8,25.2 L51.13,24.53 Z"/>
 </svg>
