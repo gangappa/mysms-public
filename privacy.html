@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — MySMS</title>
-  <meta name="description" content="Privacy Policy for MySMS for Android.">
+  <meta name="description" content="Privacy Policy for MySMS for Android (com.gangappa.mysms).">
   <link rel="canonical" href="https://gangappa.github.io/mysms-public/privacy.html">
   <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
@@ -24,28 +24,48 @@
     </div>
   </header>
   <main class="container" style="padding: 2.5rem 0 4rem; max-width: 74ch;">
-    <h1>Privacy Policy (Draft)</h1>
-    <p style="color: var(--muted);">App package: <code>com.gangappa.mysms</code> · Effective date: Pending v1.0 release</p>
-    <h2>Local-only processing</h2>
-    <p>MySMS declares no <code>INTERNET</code> permission. All SMS parsing, OTP detection, transaction insights, reminders, delivery timelines, search indexing (FTS4), scam warnings, and spam filtering happen locally on your device. There is no backend, analytics SDK, ad network, or account system.</p>
-    <h2>Permissions</h2>
+    <h1>Privacy Policy</h1>
+    <p style="color: var(--muted);">App: <strong>MySMS</strong> (<code>com.gangappa.mysms</code>) &middot; Effective date: December 24, 2026 &middot; Last updated: December 24, 2026</p>
+
+    <h2>1. Local-only processing</h2>
+    <p>MySMS declares <strong>no <code>INTERNET</code> permission</strong>. All SMS parsing, OTP detection, transaction insights, reminders, delivery timelines, search indexing (FTS4), scam warnings, and spam filtering happen strictly on your device. There is no backend server, user account system, analytics SDK, crash-reporting SDK, or ad network.</p>
+
+    <h2>2. Data collection &amp; sharing</h2>
+    <p>MySMS does <strong>not</strong> collect, transmit, sell, or share your SMS messages, OTPs, financial alerts, contacts, phone numbers, or personal data with the developer or any third party.</p>
+
+    <h2>3. Permissions used</h2>
     <ul>
-      <li><strong>SMS (read, receive, send):</strong> Core messaging features.</li>
-      <li><strong>Contacts (optional):</strong> Display contact names and photos locally.</li>
-      <li><strong>Phone state (optional):</strong> Detect active SIM slots for dual-SIM use.</li>
-      <li><strong>Notifications &amp; Vibrate (optional):</strong> Message and reminder alerts.</li>
+      <li><strong>SMS (<code>READ_SMS</code>, <code>RECEIVE_SMS</code>, <code>SEND_SMS</code>):</strong> Required for core text messaging when used as an SMS app.</li>
+      <li><strong>Contacts (<code>READ_CONTACTS</code>, optional):</strong> Used locally to display contact names and photos.</li>
+      <li><strong>Phone state (<code>READ_PHONE_STATE</code>, optional):</strong> Used locally to detect active SIM slots for dual-SIM filtering and sending.</li>
+      <li><strong>Notifications &amp; Vibrate (<code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code>, optional):</strong> Used for incoming message and local reminder alerts.</li>
     </ul>
-    <h2>Storage &amp; encryption</h2>
-    <p>The active local cache is stored inside Android's private Room SQLite sandbox (not separately encrypted by MySMS; protected by your device lock screen). Database and preference files are excluded from Android cloud backup and device transfer rules. Optional <code>.mysmsenc</code> backups use AES-256-GCM with PBKDF2WithHmacSHA256 and never store passwords.</p>
-    <h2>External interactions</h2>
-    <p>Links inside messages open external browsers only when you tap them (with warnings for suspicious links). Read aloud uses your device's installed Text-to-Speech engine, which may offer cloud voices depending on your Android settings.</p>
-    <h2>Website</h2>
-    <p>This static website sets no tracking cookies and loads no third-party scripts or fonts. GitHub Pages hosting may log standard HTTP requests under GitHub's Privacy Statement.</p>
+
+    <h2>4. Storage &amp; encryption</h2>
+    <p>The active local message cache is stored inside Android's private Room SQLite app sandbox (protected by Android OS isolation and your device lock screen, not separately encrypted by MySMS). Database and preference files are excluded from Android cloud backup and device-to-device transfer rules. Optional user-initiated <code>.mysmsenc</code> backups use authenticated AES-256-GCM encryption with PBKDF2WithHmacSHA256 key derivation and never store passwords.</p>
+
+    <h2>5. Data retention &amp; deletion</h2>
+    <p>All app data remains solely on your device. You can delete individual messages or threads, empty the Recycle Bin (recoverable items auto-expire after the retention period you choose, default 30 days), clear app storage in Android Settings, or uninstall MySMS at any time to remove its local cache.</p>
+
+    <h2>6. External interactions</h2>
+    <p>Links inside messages open in your external browser only when you tap them (with warnings for suspicious links). Read aloud uses your device's installed Text-to-Speech engine, which may offer network-based voices depending on your Android settings.</p>
+
+    <h2>7. Children's privacy</h2>
+    <p>MySMS is a general utility messaging app and is not directed at children under 13. The developer does not knowingly collect personal information from anyone.</p>
+
+    <h2>8. Website &amp; voluntary UPI support</h2>
+    <p>This static website sets no tracking cookies and loads no third-party scripts, fonts, or analytics. GitHub Pages hosting may log standard HTTP request metadata under GitHub's Privacy Statement. The optional “Support MySMS” section generates UPI links and QR codes locally in your browser; any payment takes place inside your chosen UPI app, and MySMS receives no payment credentials or transaction data.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>If this policy changes in a future update, the revised version will be posted on this page with an updated “Last updated” date.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions about MySMS or this Privacy Policy: <a href="mailto:hugarg50@gmail.com">hugarg50@gmail.com</a></p>
   </main>
   <footer class="site-footer">
     <div class="container footer-row">
       <span><a href="./">&larr; Back to MySMS</a></span>
-      <span>Contact: pending public release</span>
+      <span>Contact: <a href="mailto:hugarg50@gmail.com">hugarg50@gmail.com</a></span>
     </div>
   </footer>
   <script src="./app.js" defer></script>
