@@ -1,5 +1,11 @@
 # MySMS Release Changelog
 
+## v1.3 (2026-12-24)
+- Fixed launcher icon padding inside circular/adaptive masks.
+- Added 6 selectable app icons with matching app themes (**Violet, Blue, Teal, Green, Black monochrome, White monochrome**) in **Settings → Appearance → App icon & theme**.
+- Package: `com.gangappa.mysms` (`versionCode 4`), Min SDK: 24 (Android 7.0+), Size: `2.7 MB`.
+- APK SHA-256: `9bbf16b98c5a4345013f4da896aa41250aeed2209c0d7324ccc558b9e3353054`.
+
 ## v1.2 (2026-12-24)
 - Unified minimal EF-4 logo (Trusted Check + Twin Corner Sparks on flat `#5B34EA`) across launcher, monochrome themed icons, legacy WebP icons, in-app headers, onboarding, notifications, and website.
 - Package: `com.gangappa.mysms` (`versionCode 3`), Min SDK: 24 (Android 7.0+), Size: `2.7 MB`.
