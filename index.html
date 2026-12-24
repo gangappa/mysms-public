@@ -423,6 +423,51 @@
       </div>
     </section>
 
+    <section id="support" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow-pill">Voluntary Support</span>
+          <h2>&#9749; Support MySMS</h2>
+          <p class="section-sub">Enjoying MySMS? A small voluntary contribution helps keep development going. MySMS remains free to use.</p>
+        </div>
+
+        <div class="support-card">
+          <div class="support-controls">
+            <div class="support-label">Choose an amount (INR)</div>
+            <div class="amt-row" role="group" aria-label="Preset support amounts">
+              <button type="button" class="amt-chip" data-amount="5" aria-pressed="false">&#8377;5</button>
+              <button type="button" class="amt-chip active" data-amount="10" aria-pressed="true">&#8377;10</button>
+              <button type="button" class="amt-chip" data-amount="15" aria-pressed="false">&#8377;15</button>
+              <button type="button" class="amt-chip" data-amount="custom" aria-pressed="false">Custom</button>
+            </div>
+
+            <div id="custom-amount-wrap" class="custom-amt-wrap" hidden>
+              <label for="custom-amount-input">Custom amount (&#8377;)</label>
+              <input id="custom-amount-input" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 25 or 50.50" aria-describedby="custom-amount-hint custom-amount-error">
+              <span id="custom-amount-hint" class="amt-hint">Minimum &#8377;1, maximum &#8377;10,000 (up to 2 decimal places).</span>
+              <span id="custom-amount-error" class="amt-error" role="alert" hidden></span>
+            </div>
+
+            <a id="upi-pay-btn" class="btn btn-primary support-pay-btn" href="upi://pay?pa=hugarg29%40nyes&amp;pn=MySMS%20Developer&amp;am=10.00&amp;cu=INR&amp;tn=Voluntary%20support%20for%20MySMS%20development">Pay &#8377;10 with UPI</a>
+            <p id="upi-status" class="support-status" role="status" aria-live="polite"></p>
+            <p class="support-notice">Voluntary support &middot; No purchase required &middot; Payment handled by your UPI app.</p>
+          </div>
+
+          <div class="support-qr-panel">
+            <div id="upi-qr-box" class="support-qr-box">
+              <div class="qr-fallback">Loading local QR&hellip;</div>
+            </div>
+            <div id="upi-qr-label" class="support-qr-label">QR amount: &#8377;10</div>
+            <div class="support-payee-row">
+              <code id="upi-payee-id">hugarg29@nyes</code>
+              <button id="copy-upi-btn" type="button" class="btn-copy-upi">Copy UPI ID</button>
+            </div>
+            <p class="support-qr-help">Scan using any compatible UPI app. Confirm the recipient and amount before paying.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="download" class="section section-alt">
       <div class="container">
         <div class="section-head">
@@ -476,6 +521,7 @@
           <details><summary>How are updates delivered?</summary><p>Manually through GitHub Releases. There are no automatic Google Play updates or silent self-installs.</p></details>
           <details><summary>Does it work with two SIM cards?</summary><p>Yes. You can filter the inbox by SIM 1 / SIM 2 and pick a preferred sending SIM.</p></details>
           <details><summary>How can I verify the APK?</summary><p>Run <code>sha256sum MySMS-v1.3-release.apk</code> and compare against <code>SHA256SUMS.txt</code> from the same GitHub Release.</p></details>
+          <details><summary>How do voluntary UPI contributions work?</summary><p>Support is completely optional and never required to use MySMS. The QR code and UPI link are generated locally in your browser with no payment gateway or backend, so this website cannot automatically verify payment status. Always confirm the recipient and amount inside your UPI app before paying.</p></details>
         </div>
       </div>
     </section>
@@ -506,11 +552,13 @@
     <div class="container footer-row">
       <span>MySMS &bull; Proprietary app source (kept private). Website &amp; public releases hosted on GitHub.</span>
       <div class="footer-links">
+        <a href="#support">Support</a>
         <a href="./privacy.html">Privacy Policy</a>
         <a href="https://github.com/gangappa/mysms-public/releases" rel="noopener">GitHub Releases</a>
       </div>
     </div>
   </footer>
   <script src="./app.js" defer></script>
+  <script src="./support.js" defer></script>
 </body>
 </html>
